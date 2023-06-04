@@ -5,8 +5,6 @@
 /.pnp
 .pnp.js
 
-.env
-/.env
 ./.env
 
 # testing
@@ -37,3 +35,4 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+config.bat
